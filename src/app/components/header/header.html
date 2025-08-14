@@ -1,0 +1,15 @@
+
+<header class="bg-white shadow-md px-12 py-4 fixed w-full z-10">
+    <nav class="flex justify-between items-center">
+        <div 
+        routerLink=""
+        class="text-[18px] text-blue-500 font-semibold cursor-pointer">
+            <span>My Store</span>
+        </div>
+        <div>
+            <app-primary-button 
+            [label]="'Cart (' + cartService.cart().length + ')'" (onBtnClicked)="handleCartClicked()"
+            />
+        </div>
+    </nav>
+</header>
